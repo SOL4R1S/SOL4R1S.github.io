@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="검색 기록을 보존하면서 AI 학습은 거부할 수 있는 설정이 나오고, 멀티모달 임베딩 모델과 로봇 데이터 공유 소식도 전해졌어요. 오늘은 데이터 선택권과 실제 현장 적용 흐름을 함께 살펴봐요.">
+  <link rel="canonical" href="https://sol4r1s.github.io/daily/2026-12-02/">
+  <title>AI·개발 데일리 · 2026-12-02 | SOL4R1S</title>
+  <style>
+    :root { color-scheme: light; scroll-padding-top: 1.25rem; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #181817; background: #f7f7f5; font: 1.0625rem/1.72 system-ui, sans-serif; }
+    a { color: #064f96; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #064f96; outline-offset: 3px; }
+    main { width: min(100% - 2rem, 46rem); margin: auto; padding: 2rem 0 4rem; }
+    .cover { padding: clamp(1.25rem, 5vw, 2.75rem); border-radius: 1.25rem; background: #e7ecd9; }
+    .issue-label { font-size: .92rem; font-weight: 650; }
+    h1, h2, h3 { line-height: 1.28; overflow-wrap: anywhere; }
+    h1 { margin: .75rem 0; font-size: clamp(1.8rem, 5.8vw, 3.25rem); letter-spacing: -.035em; }
+    .picks { padding: 1.25rem; margin: 1.5rem 0 2rem; border: 1px solid #d7d9d1; border-radius: 1rem; }
+    .picks h2 { margin-top: 0; }
+    section { margin-top: 2rem; }
+    article { margin: .9rem 0; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid #dbded7; border-radius: 1rem; background: #fff; }
+    article h3 { margin: .5rem 0 .6rem; font-size: 1.25rem; }
+    article p, ul, ol { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.35em; }
+    li + li { margin-top: .4rem; }
+    .provenance, .source-meta, .coverage { color: #494d45; font-size: .9rem; }
+    details { border-top: 1px solid #e1e3dd; margin-top: .9rem; padding-top: .7rem; }
+    summary { width: fit-content; min-height: 2rem; cursor: pointer; font-weight: 650; }
+    dt { font-weight: 650; }
+    dd { margin: 0 0 .75rem; }
+    .video-link { font-variant-numeric: tabular-nums; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin: 0 0 1rem; font-size: .95rem; color: #494d45; }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="site-nav" aria-label="상위 이동">
+    <a href="/daily/">← AI·개발 데일리 목록</a>
+    <span aria-hidden="true">·</span>
+    <a href="/">SOL4R1S 홈</a>
+  </nav>
+  <header class="cover">
+    <div class="issue-label">AI·개발 데일리 · <time datetime="2026-12-02">2026-12-02</time></div>
+    <h1>AI 경쟁의 다음 기준은 성능만이 아니라 데이터 통제와 현장 적용이에요</h1>
+    <p>검색 기록을 보존하면서 AI 학습은 거부할 수 있는 설정이 나오고, 멀티모달 임베딩 모델과 로봇 데이터 공유 소식도 전해졌어요. 오늘은 데이터 선택권과 실제 현장 적용 흐름을 함께 살펴봐요.</p>
+  </header>
+  <nav class="picks" aria-label="먼저 볼 소식">
+    <h2>먼저 볼 소식</h2>
+    <ol>
+      <li><a href="#story-1">암호 해독 소문과 실제 논문 사이, 간극을 확인해야 해요</a></li>
+      <li><a href="#story-3">구글, 검색 기록은 두고 AI 학습만 거부하는 설정을 도입해요</a></li>
+      <li><a href="#story-4">미스트랄, 이미지·영상·텍스트를 함께 찾는 오픈 임베딩을 공개했어요</a></li>
+    </ol>
+  </nav>
+  <section aria-labelledby="section-1">
+    <h2 id="section-1">오늘의 한 줄</h2>
+    <article id="story-1">
+      <p class="provenance">중요도 9/10 · 복수 출처 대조</p>
+      <h3>암호 해독 소문과 실제 논문 사이, 간극을 확인해야 해요</h3>
+      <p>Anthropic 연구를 둘러싼 RSA-2048 해독 소문이 퍼졌지만, 보도된 논문은 실용적인 RSA 공격을 제시하지 않았어요. Ars Technica는 양자내성암호 MLWE에 대한 이론적 공격이며 현실 적용은 매우 어렵다고 설명해요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>RSA-2048이 깨졌다는 주장은 확인된 결과가 아니에요.</li>
+          <li>보도된 연구는 양자내성암호 기반인 MLWE를 다뤄요.</li>
+          <li>보도된 공격은 매우 이론적이며 현실 적용은 비현실적인 수준으로 전해졌어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>이론적 취약점은 중요하지만, 곧바로 현재 암호 체계가 깨졌다는 뜻은 아니에요.</dd>
+          <dt>지금 할 일</dt><dd>논문 요약을 확인할 때 공격 대상이 RSA인지 MLWE인지, 연구의 이론적 성격과 현실 적용 가능성을 함께 살펴보세요.</dd>
+          <dt>왜 지금</dt><dd>암호학자들의 대응 논의와 소셜미디어의 과장이 겹치며 불안이 커졌어요. 공개된 연구의 대상과 실현 가능성을 분리해 볼 시점이에요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=217975">AI타임스</a> <span class="source-meta">· 보도 · 12-02 07:00 KST</span></li>
+          <li><a href="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped">The Verge</a> <span class="source-meta">· 보도 · 12-02 06:07 KST</span></li>
+          <li><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Ars Technica</a> <span class="source-meta">· 보도 · 12-02 04:17 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-2">
+    <h2 id="section-2">사람들 반응</h2>
+    <article id="story-2">
+      <p class="provenance">중요도 6/10 · 영상에서 확인</p>
+      <h3>AI 투자 전망 영상, 종목 추천보다 가정과 근거를 점검해요</h3>
+      <p>조코딩 영상은 16초 대목에서 Anthropic과 SK하이닉스를 언급하고, 39초 대목에서 AI가 머스크를 앞지를 수 있다며 테슬라와 머스크의 위험을 논해요. 이는 영상 속 투자 관점과 해설일 뿐, 기업 전망을 독립적으로 검증해 주지는 않아요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>16초 장면에 Anthropic과 SK하이닉스가 언급돼요.</li>
+          <li>39초 대목에서 진행자는 AI가 머스크를 앞지를 수 있다는 취지로 말해요.</li>
+          <li>이 내용은 영상 속 해석과 투자 관점이에요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>영상에서 제시한 전망과 확인 가능한 기업 실적·공시를 구분해 보세요.</dd>
+          <dt>지금 할 일</dt><dd>영상에서 언급한 기업의 투자자 관계(IR) 자료와 공시를 찾아 매출·투자·사업 계획을 대조해 보세요.</dd>
+          <dt>왜 지금</dt><dd>AI 발전 전망이 기업 가치와 투자 판단에 직접 연결되는 시기예요. 낙관·비관 시나리오를 각각 어떤 전제에 기대는지 살펴볼 필요가 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://youtu.be/ZaBxpnn3ioI">조코딩 JoCoding</a> <span class="source-meta">· 유튜브 · 12-01 14:00 KST</span></li>
+          <li><a class="video-link" href="https://youtu.be/ZaBxpnn3ioI?t=16">조코딩 JoCoding 영상 0:16</a> · 화면에 Anthropic과 SK하이닉스 이름이 목록 형태로 표시되고, 아래쪽에는 진행자가 말하고 있다. 발언에서 언급된 AI·반도체 관련 기업을 보여준다.</li>
+          <li><a class="video-link" href="https://youtu.be/ZaBxpnn3ioI?t=39">조코딩 JoCoding 영상 0:39</a> · 상단에 일론 머스크의 얼굴이 크게 나오고, 아래 진행자는 AI가 머스크를 앞지를 수 있다는 취지로 말한다. 테슬라와 머스크의 위험을 논하는 대목이다.</li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-3">
+    <h2 id="section-3">새로 나왔어요</h2>
+    <article id="story-3">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>구글, 검색 기록은 두고 AI 학습만 거부하는 설정을 도입해요</h3>
+      <p>Google은 검색·지도·쇼핑 활동 기록을 유지하면서 향후 활동을 생성형 AI 학습에 쓰지 않도록 선택하는 설정을 공개했어요. 전 세계에 수개월에 걸쳐 순차 적용할 예정이에요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>검색 기록을 켠 상태로 생성형 AI 학습을 거부할 수 있어요.</li>
+          <li>Google 검색뿐 아니라 지도와 쇼핑 활동도 대상이에요.</li>
+          <li>전 세계 순차 적용에는 수개월이 걸릴 예정이에요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>검색 기록 보존과 AI 학습 동의를 별도로 관리할 수 있게 돼요.</dd>
+          <dt>지금 할 일</dt><dd>Google 계정의 Search Services History 설정에서 새 AI 학습 선택지가 표시되는지 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>기존에는 AI 학습을 막으려면 검색 기록 기능도 꺼야 했다는 보도가 있었어요. 새 선택지가 데이터 설정에 실제 반영되기 시작했어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">The Verge</a> <span class="source-meta">· 보도 · 12-02 07:15 KST</span></li>
+          <li><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google AI</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-4">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>미스트랄, 이미지·영상·텍스트를 함께 찾는 오픈 임베딩을 공개했어요</h3>
+      <p>Mistral Multimodal Embed는 이미지·영상·다국어 텍스트를 공통 벡터 공간에 연결해 서로 다른 형식 간 검색을 지원해요. 모델 가중치와 추론 코드도 공개됐어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>모델은 12억4천만 개 파라미터의 오픈 가중치 듀얼 인코더예요.</li>
+          <li>텍스트·이미지·영상이 1,024차원 공간에 매핑돼요.</li>
+          <li>중복 제거와 이미지·영상 분류에도 활용할 수 있어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>하나의 임베딩으로 문장부터 영상 클립까지 검색 질의를 구성할 수 있어요.</dd>
+          <dt>지금 할 일</dt><dd>Hugging Face 모델 페이지에서 가중치와 추론 코드를 확인하고, 보유한 이미지와 설명문으로 검색을 시험해 보세요.</dd>
+          <dt>왜 지금</dt><dd>콘텐츠 검색과 정리에서 텍스트 설명에만 의존하지 않는 선택지가 생겼어요. 개발자는 자기 데이터로 교차 형식 검색을 시험할 수 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/">The Decoder</a> <span class="source-meta">· 보도 · 12-02 06:12 KST</span></li>
+          <li><a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B">Hugging Face</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-5">
+      <p class="provenance">중요도 7/10 · 단일 매체 보도</p>
+      <h3>중소 화장품 수출을 돕는 AI 통합정보 플랫폼 가동이 보도됐어요</h3>
+      <p>인공지능신문 보도에 따르면 보건복지부가 1일부터 코스뷰에이아이 운영을 시작했어요. 국내 중소 화장품 기업이 22개국의 시장 동향과 인허가·통관 정보, 원료 사용 기준을 확인할 수 있다고 전해졌어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>EU·미국·중국을 포함한 22개국 정보를 제공해요.</li>
+          <li>원료별 사용 가능 여부와 배합 한도, 제한·금지 기준을 확인할 수 있어요.</li>
+          <li>보도된 1~9월 화장품 수출액은 전년 동기보다 31.1% 늘었어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>해외 진출 준비에서 시장 정보와 규제 확인을 한곳에서 시작할 수 있어요.</dd>
+          <dt>지금 할 일</dt><dd>코스뷰에이아이에서 진출 대상 국가를 선택해 원료 제한과 인허가·통관 정보를 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>화장품 수출이 늘어나는 가운데 국가별 규제와 절차 파악이 중소기업의 부담으로 꼽혀 왔다고 보도됐어요. 플랫폼이 현장 업무를 얼마나 줄이는지 지켜볼 만해요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.kr/news/articleView.html?idxno=42979">인공지능신문</a> <span class="source-meta">· 보도 · 12-01 19:36 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-4">
+    <h2 id="section-4">한 입 지식</h2>
+    <article id="story-6">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>모델을 바꾸지 않고 에이전트 실행 환경에 맞춰 성능을 높여요</h3>
+      <p>Hugging Face는 모델 가중치를 고정한 채 특정 코딩 에이전트 하니스 안에서 강화학습한 LoRA 어댑터를 공개했어요. Qwen3.8-27B의 Terminal-Bench 2.1 성능은 Pi 하니스에서 39%에서 55%(pass@1)로 올랐고, 작업당 평균 토큰 사용량은 2,900토큰에서 1,500토큰으로 줄었다고 밝혔어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>기본 모델 가중치는 고정하고 LoRA 어댑터를 강화학습했어요.</li>
+          <li>Pi 하니스에서 pass@1이 39%에서 55%로 올랐다고 Hugging Face가 밝혔어요.</li>
+          <li>작업당 평균 토큰 사용량은 2,900토큰에서 1,500토큰으로 줄었다고 밝혔어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>하니스와 작업 분포에 맞춰 어댑터를 학습하면 같은 기본 모델도 더 효율적으로 쓸 수 있어요.</dd>
+          <dt>지금 할 일</dt><dd>Hugging Face의 harness adapters 글에서 공개 어댑터와 학습 레시피를 확인하고, 본인 하니스의 기준 성능과 비교해 보세요.</dd>
+          <dt>왜 지금</dt><dd>에이전트 성능은 모델 자체뿐 아니라 도구 선택과 실행 방식에도 좌우돼요. 이번 결과는 특정 작업 환경에 맞춘 학습이 비용과 성공률을 함께 바꿀 수 있음을 보여줘요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.infoq.com/news/2026/12/huggingface-harness-adapters/">InfoQ</a> <span class="source-meta">· 보도 · 12-01 19:08 KST</span></li>
+          <li><a href="https://huggingface.co/blog/harness-adapters-at-scale">Hugging Face</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-5">
+    <h2 id="section-5">신기한 AI</h2>
+    <article id="story-7">
+      <p class="provenance">중요도 7/10 · 공식 자료·보도 대조</p>
+      <h3>로봇 데이터 공유가 오픈소스 생태계의 새 축으로 떠오르고 있어요</h3>
+      <p>Hugging Face의 2026년 오픈소스 보고서를 인용한 보도에 따르면, 로봇 데이터셋은 플랫폼에서 텍스트 생성 다음으로 인기 있는 데이터 유형이 됐어요. 이용자들이 로봇 텔레메트리를 공개하며 물리 AI 학습 자료를 늘리고 있어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>로봇 데이터셋이 텍스트 생성 다음으로 인기 있는 유형이라고 보고됐어요.</li>
+          <li>개인이 기록한 로봇 텔레메트리가 공개·공유되고 있어요.</li>
+          <li>보도는 이를 물리 AI 모델 학습의 기반으로 설명해요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>로봇 모델의 발전은 알고리즘뿐 아니라 실제 작동 기록을 얼마나 확보하느냐에도 달려 있어요.</dd>
+          <dt>지금 할 일</dt><dd>Hugging Face의 Fall 2026 보고서에서 데이터셋 추세와 공개 데이터의 범위를 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>로봇 프로젝트들은 자율성 확보를 위해 충분한 데이터 축적을 중시해 왔어요. 보도는 더 많은 이용자가 직접 물리 AI 모델을 학습하는 흐름으로 이어지고 있다고 전해요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/">TechCrunch AI</a> <span class="source-meta">· 보도 · 12-02 05:50 KST</span></li>
+          <li><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-6">
+    <h2 id="section-6">이거 써보세요</h2>
+    <article id="story-8">
+      <p class="provenance">중요도 7/10 · 단일 매체 보도</p>
+      <h3>AWS Strands Factory, 개발 업무용 에이전트 구조 공개가 보도됐어요</h3>
+      <p>InfoQ 보도에 따르면 AWS Strands 팀이 이슈 분류·버그 재현·수정·PR 검토·정기 정리 작업을 지원하는 소프트웨어 팩토리 참조 구조를 오픈소스로 공개했어요. GitHub, Slack, 웹 UI, CLI, 편집기 등에서 접근하는 방식으로 소개됐어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>오픈소스 참조 구조로 소개됐어요.</li>
+          <li>이슈별·PR별·대화별 지속 세션과 메모리를 사용해요.</li>
+          <li>AWS 계정의 Bedrock AgentCore Runtime에 배포하는 구성이에요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>참조 구조를 통해 이슈·PR·대화 단위의 지속 세션과 메모리로 개발 업무를 연결하는 구성을 살펴볼 수 있어요.</dd>
+          <dt>지금 할 일</dt><dd>InfoQ 기사에서 Strands Factory의 오픈소스 구조와 GitHub·Slack 연동 방식을 먼저 살펴보세요.</dd>
+          <dt>왜 지금</dt><dd>개발 에이전트가 단발성 코드 생성을 넘어 일상적인 유지보수 흐름에 들어가는 사례가 늘고 있어요. 팀은 실제 업무에 필요한 연결 지점과 지속 세션 구성을 살펴볼 수 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/">InfoQ</a> <span class="source-meta">· 보도 · 12-02 04:50 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section class="coverage" aria-labelledby="coverage">
+    <h2 id="coverage">수집 범위</h2>
+    <p>수집 08:00 KST · 최근 36시간 · 기사 후보 38건 · 선정 8건</p>
+    <p>영상 후보 17편 · 영상 확인 1편</p>
+  </section>
+</main>
+</body>
+</html>
