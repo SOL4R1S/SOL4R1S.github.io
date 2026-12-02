@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="오늘은 AI 개발의 속도와 검증 책임이 함께 시험대에 올라요. 모델 출시 소식뿐 아니라, 실제 코드와 생물학 연구에서 무엇을 확인했고 무엇을 더 확인해야 하는지 살펴봐요.">
+  <link rel="canonical" href="https://sol4r1s.github.io/daily/2026-12-03/">
+  <title>AI·개발 데일리 · 2026-12-03 | SOL4R1S</title>
+  <style>
+    :root { color-scheme: light; scroll-padding-top: 1.25rem; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #181817; background: #f7f7f5; font: 1.0625rem/1.72 system-ui, sans-serif; }
+    a { color: #064f96; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #064f96; outline-offset: 3px; }
+    main { width: min(100% - 2rem, 46rem); margin: auto; padding: 2rem 0 4rem; }
+    .cover { padding: clamp(1.25rem, 5vw, 2.75rem); border-radius: 1.25rem; background: #e7ecd9; }
+    .issue-label { font-size: .92rem; font-weight: 650; }
+    h1, h2, h3 { line-height: 1.28; overflow-wrap: anywhere; }
+    h1 { margin: .75rem 0; font-size: clamp(1.8rem, 5.8vw, 3.25rem); letter-spacing: -.035em; }
+    .picks { padding: 1.25rem; margin: 1.5rem 0 2rem; border: 1px solid #d7d9d1; border-radius: 1rem; }
+    .picks h2 { margin-top: 0; }
+    section { margin-top: 2rem; }
+    article { margin: .9rem 0; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid #dbded7; border-radius: 1rem; background: #fff; }
+    article h3 { margin: .5rem 0 .6rem; font-size: 1.25rem; }
+    article p, ul, ol { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.35em; }
+    li + li { margin-top: .4rem; }
+    .provenance, .source-meta, .coverage { color: #494d45; font-size: .9rem; }
+    details { border-top: 1px solid #e1e3dd; margin-top: .9rem; padding-top: .7rem; }
+    summary { width: fit-content; min-height: 2rem; cursor: pointer; font-weight: 650; }
+    dt { font-weight: 650; }
+    dd { margin: 0 0 .75rem; }
+    .video-link { font-variant-numeric: tabular-nums; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin: 0 0 1rem; font-size: .95rem; color: #494d45; }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="site-nav" aria-label="상위 이동">
+    <a href="/daily/">← AI·개발 데일리 목록</a>
+    <span aria-hidden="true">·</span>
+    <a href="/">SOL4R1S 홈</a>
+  </nav>
+  <header class="cover">
+    <div class="issue-label">AI·개발 데일리 · <time datetime="2026-12-03">2026-12-03</time></div>
+    <h1>안전 검증부터 현장 적용까지, 에이전트 시대의 속도와 신뢰를 가늠해 봐요</h1>
+    <p>오늘은 AI 개발의 속도와 검증 책임이 함께 시험대에 올라요. 모델 출시 소식뿐 아니라, 실제 코드와 생물학 연구에서 무엇을 확인했고 무엇을 더 확인해야 하는지 살펴봐요.</p>
+  </header>
+  <nav class="picks" aria-label="먼저 볼 소식">
+    <h2>먼저 볼 소식</h2>
+    <ol>
+      <li><a href="#story-1">Gemini 4 Live, 음성 응답과 실시간 번역 속도 높여요</a></li>
+      <li><a href="#story-7">CellGemma, CAR-T에 둔감한 암세포를 민감하게 할 후보 찾아요</a></li>
+      <li><a href="#story-2">앤트로픽, 안전성 점검 위해 차세대 학습 최소 6주 미뤄요</a></li>
+    </ol>
+  </nav>
+  <section aria-labelledby="section-1">
+    <h2 id="section-1">오늘의 한 줄</h2>
+    <article id="story-1">
+      <p class="provenance">중요도 9/10 · 공식 자료·보도 대조</p>
+      <h3>Gemini 4 Live, 음성 응답과 실시간 번역 속도 높여요</h3>
+      <p>구글은 Gemini 4 Live와 Live Translate를 공개했어요. 회사는 첫 음성 응답이 0.39초로 전작보다 3배 이상 빨라졌고, 번역은 70개 넘는 언어를 지원한다고 밝혔어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>실시간 영상 기능은 화면이나 카메라 장면 변화에 먼저 반응할 수 있어요.</li>
+          <li>Live Translate는 70개 넘는 언어와 2천 개 이상의 음성을 지원한다고 발표했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>0.39초는 구글이 제시한 수치예요. 체감 품질은 언어와 작업에 따라 달라질 수 있으니 직접 비교가 필요해요.</dd>
+          <dt>지금 할 일</dt><dd>Gemini 앱이나 Google AI Studio에서 자주 쓰는 언어 조합으로 응답 지연과 번역 결과를 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>실시간 대화형 AI의 경쟁이 모델 성능뿐 아니라 응답 지연과 실제 사용 흐름으로 옮겨가고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder</a> <span class="source-meta">· 보도 · 12-03 04:43 KST</span></li>
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google AI</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-2">
+    <h2 id="section-2">사람들 반응</h2>
+    <article id="story-2">
+      <p class="provenance">중요도 8/10 · 단일 매체 보도</p>
+      <h3>앤트로픽, 안전성 점검 위해 차세대 학습 최소 6주 미뤄요</h3>
+      <p>AI타임스 보도에 따르면, 다리오 아모데이 CEO는 차세대 모델 사전학습 시작을 내년 1월로 최소 6주 연기하고, 새 최첨단 모델을 후속 연구에 쓰기 전에도 14일 대기하겠다고 밝혔어요. 안전성 진전이 부족하면 추가 연기 가능성도 열어뒀어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>사전학습 시작을 최소 6주 미뤄 내년 1월로 잡았어요.</li>
+          <li>후속 모델 연구에 새 최첨단 모델을 쓰기 전 14일 대기하기로 했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>안전 조치를 일정에 넣는 선택은 경쟁력과 별개로 평가하기 어려워요. 실제 안전성 진전과 출시 일정 변화를 함께 봐야 해요.</dd>
+          <dt>지금 할 일</dt><dd>앤트로픽의 다음 일정 발표에서 사전학습 시작 시점과 안전성 평가 기준이 구체화되는지 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>구글의 개발 속도가 빨라졌다는 보도가 나온 가운데, 안전 점검에 쓸 시간이 경쟁 속도에 어떤 영향을 줄지 주목돼요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218012">AI타임스</a> <span class="source-meta">· 보도 · 12-03 07:00 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-3">
+    <h2 id="section-3">새로 나왔어요</h2>
+    <article id="story-3">
+      <p class="provenance">중요도 8/10 · 공식 자료</p>
+      <h3>Aurora PostgreSQL 브랜칭 미리보기, 변경 검증용 DB를 분리해요</h3>
+      <p>AWS가 프로덕션 데이터를 바탕으로 개발자·에이전트·PR마다 격리된 데이터베이스 브랜치를 만드는 미리보기를 발표했어요. 브랜치는 서버리스 컴퓨팅과 복사 후 쓰기 저장소를 사용해요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>각 개발자와 에이전트, PR이 독립된 브랜치에서 병렬 검증할 수 있어요.</li>
+          <li>브랜치 기능 자체에는 추가 요금이 없고, 사용한 서버리스 컴퓨팅 등 사용량에 따라 과금된다고 안내했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>브랜치에서 마이그레이션을 시험해도 운영 환경의 권한과 데이터 정책을 별도로 확인해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>AWS 발표에서 미리보기 제공 지역과 지원 버전을 확인하고, 테스트용 마이그레이션을 격리 브랜치에서 검증해 보세요.</dd>
+          <dt>왜 지금</dt><dd>코딩 에이전트가 스키마 변경을 더 빠르게 제안하면서, 운영 데이터에 영향을 주지 않는 병렬 검증 환경의 필요성이 커졌어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/">AWS What&#x27;s New</a> <span class="source-meta">· 공식 자료 · 12-03 01:00 KST</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-4">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>AWS Context 정식 출시, 업무 용어와 규칙을 에이전트용 그래프로 묶어요</h3>
+      <p>AWS Context가 정식 출시돼 데이터와 문서에서 업무 용어, 계산 방식, 정책의 관계를 그래프로 구성해요. 에이전트는 MCP 도구로 여러 출처를 검색하고 답변 근거를 확인할 수 있어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>AWS Glue, S3, Redshift, Salesforce, Google Drive 등 연결을 지원한다고 안내했어요.</li>
+          <li>MCP 도구를 통해 Bedrock 계열과 Claude Code, Kiro 등에서 활용할 수 있어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>공유 컨텍스트가 있어도 그래프의 정확성은 입력한 데이터와 정책에 달려요. 실제 업무 질문으로 검토해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>AWS Context 공식 안내에서 연결 가능한 데이터 원본과 접근 권한 상속 방식을 확인하고, 자주 묻는 업무 질문으로 출처 추적을 시험해 보세요.</dd>
+          <dt>왜 지금</dt><dd>기업 에이전트가 프롬프트에만 의존하지 않고 조직의 데이터와 규칙을 참조하는 방식이 서비스로 나오고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.infoq.com/news/2026/12/aws-context-ga/">InfoQ</a> <span class="source-meta">· 보도 · 12-03 03:14 KST</span></li>
+          <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/">AWS What&#x27;s New</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-5">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>ChatGPT Dots, Plus 전 세계와 유럽 이용자로 확대돼요</h3>
+      <p>OpenAI는 상시형 보조 에이전트 Dots를 Plus 전 세계 이용자와 EEA·영국·스위스의 더 많은 요금제로 확대한다고 밝혔어요. 요청하기 전에 먼저 도움을 찾고, 승인 후 작업을 진행하는 등 지속적인 일을 맡는 능동형 비서 기능이에요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>Dots는 Plus, Pro, Business Standard·Premium에서 제공되고 Enterprise에는 기본 활성화된다고 발표됐어요.</li>
+          <li>The Verge 보도에 따르면 기존 월 100달러대 Pro 요금제 등에서 제공되던 Dots가 월 20달러 Plus 요금제로 확대됐어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>지속적으로 일을 맡기는 기능인 만큼 편리함과 함께 데이터 접근 범위와 승인 흐름을 미리 살펴야 해요.</dd>
+          <dt>지금 할 일</dt><dd>OpenAI의 Dots 안내에서 이용 가능 요금제와 지원 지역을 확인하고, 맡길 작업과 승인 조건을 살펴보세요.</dd>
+          <dt>왜 지금</dt><dd>에이전트가 요청에 답하는 단계를 넘어 사용자의 일상 업무를 계속 살피는 형태로 접근성을 넓히고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign">The Verge</a> <span class="source-meta">· 보도 · 12-02 23:30 KST</span></li>
+          <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-4">
+    <h2 id="section-4">한 입 지식</h2>
+    <article id="story-6">
+      <p class="provenance">중요도 8/10 · 단일 매체 보도</p>
+      <h3>코드 생성이 쉬워질수록 검증을 개발 흐름에 넣어야 해요</h3>
+      <p>Sonar CEO 타리크 샤우캇은 코딩 에이전트가 만든 코드의 복잡성·버그·보안 문제가 남아 있다고 설명해요. 발표 영상은 요구사항 정리부터 생성, 반복 검증, 코드 리뷰, 품질 관문, 테스트와 배포까지 이어지는 흐름을 제안해요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>215초: 최근 모델일수록 50% 정확도로 완료 가능한 과업 시간이 길어지는 그래프를 보여줘요.</li>
+          <li>295초: 모델별 코드 복잡성·버그·보안 지표를 비교하며 품질 문제가 남는다고 설명해요.</li>
+          <li>502초와 892초: 코드 동작 검증과 전체 신뢰성을 구분하고 반복 검증·리뷰를 개발 흐름에 배치해요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>발표자의 관점은 검증 체계의 필요성을 강조해요. 모델별 수치나 성과는 영상에 나온 조건과 지표를 함께 살펴야 해요.</dd>
+          <dt>지금 할 일</dt><dd>영상의 개발 흐름을 참고해 작은 작업 하나에 자동 테스트와 보안 검토를 추가하고, 배포 전 품질 관문을 점검해 보세요.</dd>
+          <dt>왜 지금</dt><dd>에이전트가 더 긴 작업을 해내는 가운데, 코드가 많아지는 속도만큼 신뢰성을 확인하는 과정도 중요해지고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/">TechCrunch AI</a> <span class="source-meta">· 보도 · 12-03 02:02 KST</span></li>
+          <li><a href="https://youtu.be/VrpEyglYgeU">AI Engineer</a> <span class="source-meta">· 유튜브 · 발행 시각 미확인</span></li>
+          <li><a class="video-link" href="https://youtu.be/VrpEyglYgeU?t=215">AI Engineer 영상 3:35</a> · 소프트웨어 과업을 50% 정확도로 완료하는 데 필요한 시간의 변화를 연도별로 나타낸 산점도다. 그래프는 최근 모델일수록 완료 가능한 과업 시간이 길어지는 흐름을 보여 주며, 발표자는 코딩 에이전트의 빠른 향상을 설명한다.</li>
+          <li><a class="video-link" href="https://youtu.be/VrpEyglYgeU?t=295">AI Engineer 영상 4:55</a> · Gemini 3.1 Pro High, Claude Opus 4.7 Thinking, GPT-5.5 Medium의 복잡도·버그·보안 이슈 지표를 나란히 비교한다. 화면에 모델별 수치가 제시되며, 발표 맥락은 모델이 더 똑똑해져도 코드 품질 문제가 남는다는 점이다.</li>
+          <li><a class="video-link" href="https://youtu.be/VrpEyglYgeU?t=502">AI Engineer 영상 8:22</a> · 슬라이드는 코드의 동작은 증명할 수 있지만 소프트웨어 전체의 신뢰성은 별도 문제라고 대비하며, AI 개발 성공의 핵심으로 검증을 강조한다.</li>
+          <li><a class="video-link" href="https://youtu.be/VrpEyglYgeU?t=892">AI Engineer 영상 14:52</a> · 요구사항과 제약을 정리하고 코드를 생성한 뒤, 루프형 검증·코드 리뷰·품질 게이트를 거쳐 테스트와 배포로 이어지는 개발 흐름도다. 검증을 생성 이후의 덧붙임이 아니라 개발 시스템에 포함해야 한다는 주장을 시각화한다.</li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-5">
+    <h2 id="section-5">신기한 AI</h2>
+    <article id="story-7">
+      <p class="provenance">중요도 9/10 · 공식 자료·보도 대조</p>
+      <h3>CellGemma, CAR-T에 둔감한 암세포를 민감하게 할 후보 찾아요</h3>
+      <p>구글 딥마인드의 CellGemma는 약물이나 유전자 변화에 따른 세포 반응을 예측해요. 연구진은 100만 회 넘는 가상 실험으로 후보를 좁혔고, 내성 종양세포를 CAR-T 면역치료에 민감하게 하는 후보를 실험실에서 확인했다고 밝혔어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>CellGemma는 5억6,400만 개 이상의 세포 상태 데이터를 학습했다고 소개됐어요.</li>
+          <li>단일 워크스테이션 GPU에서 구동 가능하도록 설계됐다고 발표했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>실험실 검증은 초기 근거예요. 환자 치료 효과나 임상 적용이 입증됐다는 뜻은 아니에요.</dd>
+          <dt>지금 할 일</dt><dd>구글 딥마인드의 연구 발표에서 후보 약물과 실험 조건, 후속 검증 계획을 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>가상 스크리닝 결과가 실제 세포 실험으로 이어졌다는 점에서 AI 생물학 연구의 적용 가능성을 보여줘요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218025">AI타임스</a> <span class="source-meta">· 보도 · 12-02 18:15 KST</span></li>
+          <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google AI</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-6">
+    <h2 id="section-6">이거 써보세요</h2>
+    <article id="story-8">
+      <p class="provenance">중요도 8/10 · 공식 자료</p>
+      <h3>MolmoWeb 2, 브라우저 화면을 다루는 오픈 시각 에이전트를 공개했어요</h3>
+      <p>앨런AI가 장시간 웹 탐색 작업용 MolmoWeb 2를 공개했어요. 4B부터 27B까지 세 가지 모델의 가중치와 학습 데이터를 제공해, 개발자가 사이트와 업무에 맞게 적용할 수 있어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>사람과 같은 페이지와 컨트롤을 사용해 탐색하도록 설계됐어요.</li>
+          <li>가중치와 학습 데이터를 세 가지 크기로 공개했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>긴 탐색 작업을 지원한다고 해도 실제 사이트에서의 성공률과 안정성은 업무별로 검증해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>Hugging Face의 MolmoWeb 2 자료에서 모델 크기와 학습 데이터 공개 범위를 확인한 뒤, 공개된 예제로 반복 작업을 시험해 보세요.</dd>
+          <dt>왜 지금</dt><dd>웹 에이전트 개발자가 공개 모델을 직접 실행하고 자신의 작업 흐름에 맞춰 조정할 선택지가 늘었어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://huggingface.co/blog/allenai/molmoweb2">Hugging Face</a> <span class="source-meta">· 공식 자료 · 12-03 00:59 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section class="coverage" aria-labelledby="coverage">
+    <h2 id="coverage">수집 범위</h2>
+    <p>수집 08:00 KST · 최근 36시간 · 기사 후보 38건 · 선정 8건</p>
+    <p>영상 후보 19편 · 영상 확인 2편</p>
+  </section>
+</main>
+</body>
+</html>
