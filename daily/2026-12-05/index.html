@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="오늘은 AI 성능 경쟁과 함께 책임·접근 통제 문제가 전면에 올라왔어요. 반도체 투자와 독립 안전 평가, 에이전트 정책 도구가 실제 현장에서 어떤 변화를 만들지 살펴볼게요.">
+  <link rel="canonical" href="https://sol4r1s.github.io/daily/2026-12-05/">
+  <title>AI·개발 데일리 · 2026-12-05 | SOL4R1S</title>
+  <style>
+    :root { color-scheme: light; scroll-padding-top: 1.25rem; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #181817; background: #f7f7f5; font: 1.0625rem/1.72 system-ui, sans-serif; }
+    a { color: #064f96; text-underline-offset: .15em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #064f96; outline-offset: 3px; }
+    main { width: min(100% - 2rem, 46rem); margin: auto; padding: 2rem 0 4rem; }
+    .cover { padding: clamp(1.25rem, 5vw, 2.75rem); border-radius: 1.25rem; background: #e7ecd9; }
+    .issue-label { font-size: .92rem; font-weight: 650; }
+    h1, h2, h3 { line-height: 1.28; overflow-wrap: anywhere; }
+    h1 { margin: .75rem 0; font-size: clamp(1.8rem, 5.8vw, 3.25rem); letter-spacing: -.035em; }
+    .picks { padding: 1.25rem; margin: 1.5rem 0 2rem; border: 1px solid #d7d9d1; border-radius: 1rem; }
+    .picks h2 { margin-top: 0; }
+    section { margin-top: 2rem; }
+    article { margin: .9rem 0; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid #dbded7; border-radius: 1rem; background: #fff; }
+    article h3 { margin: .5rem 0 .6rem; font-size: 1.25rem; }
+    article p, ul, ol { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.35em; }
+    li + li { margin-top: .4rem; }
+    .provenance, .source-meta, .coverage { color: #494d45; font-size: .9rem; }
+    details { border-top: 1px solid #e1e3dd; margin-top: .9rem; padding-top: .7rem; }
+    summary { width: fit-content; min-height: 2rem; cursor: pointer; font-weight: 650; }
+    dt { font-weight: 650; }
+    dd { margin: 0 0 .75rem; }
+    .video-link { font-variant-numeric: tabular-nums; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin: 0 0 1rem; font-size: .95rem; color: #494d45; }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="site-nav" aria-label="상위 이동">
+    <a href="/daily/">← AI·개발 데일리 목록</a>
+    <span aria-hidden="true">·</span>
+    <a href="/">SOL4R1S 홈</a>
+  </nav>
+  <header class="cover">
+    <div class="issue-label">AI·개발 데일리 · <time datetime="2026-12-05">2026-12-05</time></div>
+    <h1>엔비디아 청문회부터 AI 에이전트 통제까지, 커지는 AI의 책임과 인프라 경쟁</h1>
+    <p>오늘은 AI 성능 경쟁과 함께 책임·접근 통제 문제가 전면에 올라왔어요. 반도체 투자와 독립 안전 평가, 에이전트 정책 도구가 실제 현장에서 어떤 변화를 만들지 살펴볼게요.</p>
+  </header>
+  <nav class="picks" aria-label="먼저 볼 소식">
+    <h2>먼저 볼 소식</h2>
+    <ol>
+      <li><a href="#story-1">OpenAI 독립 평가 파일럿, 평가 범위를 두고 참여 연구진과 이견</a></li>
+      <li><a href="#story-6">클로드의 수학 반례 보도와 격자 알고리즘 영상, 검증과 암호 영향 구분해야 해요</a></li>
+      <li><a href="#story-2">젠슨 황 청문회, 엔비디아 칩 밀수 의혹 둘러싼 의회 압박 확대</a></li>
+    </ol>
+  </nav>
+  <section aria-labelledby="section-1">
+    <h2 id="section-1">오늘의 한 줄</h2>
+    <article id="story-1">
+      <p class="provenance">중요도 9/10 · 공식 자료·보도 대조</p>
+      <h3>OpenAI 독립 평가 파일럿, 평가 범위를 두고 참여 연구진과 이견</h3>
+      <p>아폴로 리서치 책임자는 OpenAI의 평가 파일럿에서 약속한 접근 범위가 제한됐다고 공개적으로 문제를 제기했어요. OpenAI가 공개한 첫 평가 단계에는 아폴로 리서치를 포함한 네 기관이 참여하며, 내부 모델과 자료에 접근해 안전성을 평가한다고 설명돼 있어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>아폴로 측은 평가가 한 모델의 학습 과정 일부로 제한됐다고 주장했어요.</li>
+          <li>OpenAI는 모델 체크포인트, 소스 코드, 평가 자료 등 내부 자원에 대한 접근을 평가별로 제공한다고 밝혔어요.</li>
+          <li>공식 발표에는 아폴로 리서치, METR, Transluce, Goodfire가 이름을 올렸어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>독립 평가의 신뢰성은 평가 기관의 이름뿐 아니라 범위, 접근 권한, 결과 공개 방식에 달려 있어요.</dd>
+          <dt>지금 할 일</dt><dd>OpenAI의 평가 계획에서 접근 가능한 자료와 공개 약속을 확인한 뒤, 아폴로 리서치의 공개 설명과 비교해 보세요.</dd>
+          <dt>왜 지금</dt><dd>외부 평가를 도입했다는 사실보다 실제 평가자가 무엇을 살펴볼 수 있는지가 신뢰의 기준으로 떠올랐어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">TechCrunch AI</a> <span class="source-meta">· 보도 · 12-05 06:02 KST</span></li>
+          <li><a href="https://openai.com/index/our-first-phase-of-embedded-assessments/">OpenAI</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-2">
+    <h2 id="section-2">사람들 반응</h2>
+    <article id="story-2">
+      <p class="provenance">중요도 8/10 · 복수 출처 대조</p>
+      <h3>젠슨 황 청문회, 엔비디아 칩 밀수 의혹 둘러싼 의회 압박 확대</h3>
+      <p>미 상원 청문회에서 젠슨 황 CEO가 중국으로의 칩 전용 의혹 등을 두고 장시간 질문을 받았어요. 여러 매체는 해명이 논란을 가라앉히기보다 의회와 정치권의 관심을 키웠다고 전했어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>가디언은 상원 위원들이 추가 조사 가능성을 시사했다고 보도했어요.</li>
+          <li>테크크런치는 청문회가 논란을 좁히지 못하고 더 넓혔다고 평가했어요.</li>
+          <li>더버지는 트럼프 대통령의 공개 발언이 하루 사이 달라진 점을 다뤘어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>보도된 의혹과 청문회 반응을 확정된 위법 사실과 구분해 보세요. 규제 논의가 공급망 관리에 미칠 영향도 주목할 만해요.</dd>
+          <dt>지금 할 일</dt><dd>각 보도의 청문회 발언과 후속 의회 일정을 확인하고, 제기된 의혹에 대한 엔비디아의 공식 입장을 찾아 대조해 보세요.</dd>
+          <dt>왜 지금</dt><dd>청문회 뒤에도 초당적 비판과 정치권의 엇갈린 반응이 이어지며 칩 밀수 의혹과 빅테크 자율 규제 논란이 커지고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next">The Guardian</a> <span class="source-meta">· 보도 · 12-05 07:13 KST</span></li>
+          <li><a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/">TechCrunch AI</a> <span class="source-meta">· 보도 · 12-05 03:52 KST</span></li>
+          <li><a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth">The Verge</a> <span class="source-meta">· 보도 · 12-05 03:45 KST</span></li>
+          <li><a href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress">The Verge</a> <span class="source-meta">· 보도 · 12-04 08:15 KST</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-3">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>Hugging Face 보고서: 오픈 모델 관심과 코딩 에이전트 저장소 증가</h3>
+      <p>Hugging Face의 2026년 가을 보고서는 Qwen3.8-27B가 첫 달 1만3천 개 넘는 좋아요를 얻었고, 오픈 모델이 비공개 최상위 모델보다 몇 달가량 뒤처진다고 분석했어요. 보고서에는 코딩 에이전트가 새 저장소 생성에서 차지하는 비중과 로보틱스 데이터 업로드 증가도 담겼어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>공식 보고서는 Qwen3.8-27B가 첫 달 1만3천 개 이상 좋아요를 받았다고 밝혔어요.</li>
+          <li>The Decoder는 보고서가 오픈 모델이 비공개 모델보다 벤치마크에서 두 달에서 다섯 달 뒤처진다고 봤다고 전했어요.</li>
+          <li>The Decoder는 9월 신규 저장소 중 코딩 에이전트가 만든 비중을 7분의 1로 전했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>좋아요와 저장소 수는 관심의 신호이지 모델 품질이나 안전성의 직접 측정치는 아니에요.</dd>
+          <dt>지금 할 일</dt><dd>Hugging Face의 가을 보고서 원문에서 모델 채택 지표와 코딩 에이전트 저장소 산정 방식을 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>모델 공개 수뿐 아니라 개발자 채택, 파생 모델, 에이전트가 만드는 코드가 오픈 생태계의 변화를 보여주는 지표로 부상했어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/">The Decoder</a> <span class="source-meta">· 보도 · 12-05 02:12 KST</span></li>
+          <li><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-3">
+    <h2 id="section-3">새로 나왔어요</h2>
+    <article id="story-4">
+      <p class="provenance">중요도 8/10 · 단일 매체 보도</p>
+      <h3>TSMC, 애리조나 반도체 캠퍼스에 1,000억 달러 추가 투자 발표</h3>
+      <p>TSMC가 애리조나 공장 단지에 1,000억 달러를 더 투자하겠다고 발표했어요. 발표는 다섯 번째 웨이퍼 공장 기공식에서 나왔고, 회사는 미국 내 첨단 반도체 생태계 구축을 내세웠어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>추가 투자 규모는 1,000억 달러라고 보도됐어요.</li>
+          <li>기존 애리조나 단지에는 다섯 개 공장이 있다고 기사에서 전했어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>투자 발표만으로 생산량이나 공급 부족 해소 시점을 단정할 수는 없어요. 공장 건설과 가동 일정이 후속 확인 지점이에요.</dd>
+          <dt>지금 할 일</dt><dd>TSMC의 공식 투자 발표와 애리조나 공장별 건설·가동 일정을 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>AI 칩 수요가 이어지는 가운데 생산 능력의 지역 분산과 미국 내 제조 투자가 동시에 주목받고 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">TechCrunch AI</a> <span class="source-meta">· 보도 · 12-05 07:07 KST</span></li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-5">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>카카오, Kanana-2 오디오 인코더 두 종 공개</h3>
+      <p>카카오는 약 6억 파라미터의 Medium Plus와 약 1억2천만 파라미터의 Tiny 오디오 인코더를 오픈소스로 공개했어요. 보도된 평가에서 Medium Plus는 비교 대상보다 한국어 문자 오류율이 낮았고, 오디오 처리 시간과 메모리 사용량을 줄였다고 해요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>두 모델은 80밀리초부터 30초까지 청크 길이를 조절할 수 있다고 소개됐어요.</li>
+          <li>보도된 10분 음성 실험에서 기존 구조 대비 인코더 처리 시간은 47.5% 수준으로 줄고, 최대 메모리는 21.9% 감소했어요.</li>
+          <li>공식 허깅페이스 컬렉션에서 공개 모델을 확인할 수 있어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>기사에 나온 성능 수치는 카카오가 제시한 평가 조건에 따른 결과예요. 실제 적용 전에는 데이터와 지연 시간 조건을 맞춰 비교해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>허깅페이스의 Kanana-2 오디오 인코더 컬렉션에서 모델 카드와 사용 예제를 확인하고, 짧은 한국어 음성으로 시험해 보세요.</dd>
+          <dt>왜 지금</dt><dd>실시간 음성 대화와 장시간 녹음 분석을 함께 겨냥한 한국어 음성 모델의 공개 구현을 직접 살펴볼 수 있어요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.kr/news/articleView.html?idxno=43049">인공지능신문</a> <span class="source-meta">· 보도 · 12-04 20:00 KST</span></li>
+          <li><a href="https://huggingface.co/collections/kakaocorp/kanana-2-audio-encoder">Hugging Face</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-4">
+    <h2 id="section-4">신기한 AI</h2>
+    <article id="story-6">
+      <p class="provenance">중요도 9/10 · 단일 매체 보도</p>
+      <h3>클로드의 수학 반례 보도와 격자 알고리즘 영상, 검증과 암호 영향 구분해야 해요</h3>
+      <p>AI타임스는 클로드가 오픈AI의 기존 연구를 활용해 약 90년 된 불변 부분공간 문제 반례 증명을 완성했다고 보도했어요. 한편 소개된 영상은 283쪽 격자 양자 알고리즘 논문과 Lean 검증, 양자내성 암호가 깨지지 않았다는 Cloudflare 설명을 다뤘어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>AI타임스는 클로드가 오픈AI의 수학 연구를 참고해 11월 14일 불변 부분공간 문제 반례 증명을 완성했다고 전했어요.</li>
+          <li>영상 17초와 81초에는 283쪽 격자 양자 알고리즘 논문과 Anthropic의 모듈 격자 Lean 검증 화면이 나와요.</li>
+          <li>영상 106초에는 이번 결과로 양자내성 암호가 깨지지 않았다는 Cloudflare 블로그 화면이 소개돼요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>보도와 영상이 다루는 연구 주제가 서로 다른 만큼, Lean 검증 범위와 암호 안전성 설명을 각 출처에 맞게 분리해 해석해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>AI타임스에서 불변 부분공간 문제 접근 방식을 확인하고, 영상 17초·81초·106초의 격자 논문과 Lean 검증, Cloudflare 설명을 대조해 보세요.</dd>
+          <dt>왜 지금</dt><dd>AI의 수학·이론 연구 활용 사례가 잇따라 소개되는 만큼, 개별 연구의 주제와 형식 검증 범위, 실제 보안·암호 영향을 구분해 봐야 해요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218102">AI타임스</a> <span class="source-meta">· 보도 · 12-04 17:49 KST</span></li>
+          <li><a href="https://youtu.be/rQktQuQajV0">Two Minute Papers</a> <span class="source-meta">· 유튜브 · 12-03 18:52 KST</span></li>
+          <li><a class="video-link" href="https://youtu.be/rQktQuQajV0?t=17">Two Minute Papers 영상 0:17</a> · 화면에 논문 카드가 보이며 ‘Galactic quasi-polynomial quantum algorithms for integral and module lattices’라는 제목과 ‘283 pages’, ‘Lean 4 proofs’ 표기가 있다. 논문 자체와 형식 검증된 증명이 소개된다.</li>
+          <li><a class="video-link" href="https://youtu.be/rQktQuQajV0?t=81">Two Minute Papers 영상 1:21</a> · Anthropic의 formal-math/lattices 코드 화면에 모듈 격자 정리의 형식화된 명제가 표시되고, ‘checked by Lean’ 표시가 있다. 이론적 결과를 Lean으로 검증했음을 보여준다.</li>
+          <li><a class="video-link" href="https://youtu.be/rQktQuQajV0?t=106">Two Minute Papers 영상 1:46</a> · Cloudflare 블로그 화면에 ‘Post-quantum cryptography is still safe’라는 제목이 크게 보인다. 내레이션의 설명과 함께 양자내성 암호가 이번 결과로 깨지지 않았다는 입장을 전달한다.</li>
+        </ul>
+      </details>
+    </article>
+    <article id="story-7">
+      <p class="provenance">중요도 8/10 · 단일 매체 보도</p>
+      <h3>AI 문헌 검토 연구, 385시간 걸리던 작업을 20시간으로 줄일 가능성 제시</h3>
+      <p>옥스퍼드대와 임페리얼 칼리지 런던 연구진이 감염병 논문 16,248편을 활용해 AI의 체계적 문헌 검토 능력을 평가했어요. 보도에 따르면 검토 작업 시간이 385시간에서 20시간으로 줄어드는 결과가 나왔어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>연구는 감염병 관련 논문 16,248편을 평가 기반으로 삼았어요.</li>
+          <li>주요 모델 5종의 선별·정보 추출을 인간 전문가 결과와 비교했다고 보도됐어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>AI는 문헌 검토를 빠르게 보조할 수 있지만, 포함·제외 기준과 추출 결과를 전문가가 확인하는 과정이 중요해요.</dd>
+          <dt>지금 할 일</dt><dd>AgentSLR 도구와 연구 결과를 찾아 평가 대상 모델, 인간 검토 기준, 오류 유형을 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>논문 검색과 선별은 연구 현장의 반복적 병목이에요. 다만 시간 절감과 근거의 정확성은 별도로 살펴야 해요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.aitimes.kr/news/articleView.html?idxno=43048">인공지능신문</a> <span class="source-meta">· 보도 · 12-04 18:30 KST</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section aria-labelledby="section-5">
+    <h2 id="section-5">이거 써보세요</h2>
+    <article id="story-8">
+      <p class="provenance">중요도 8/10 · 공식 자료·보도 대조</p>
+      <h3>AWS Greenlight 미리보기, 에이전트 도구 정책을 검토하고 적용해요</h3>
+      <p>AWS가 에이전트의 도구 호출 정책을 작성·점검하고 승인된 규칙을 에이전트 바깥에서 집행하는 Greenlight 미리보기를 발표했어요. AWS에 따르면 절차 문서와 실행 기록에서 규칙 후보를 만들고, 검토 후 정책을 배포할 수 있어요.</p>
+      <details>
+        <summary>자세히 보기</summary>
+        <ul>
+          <li>AWS는 정책 초안에서 규칙 간 충돌과 위험한 권한 조합을 찾는다고 설명해요.</li>
+          <li>승인된 정책은 Amazon Bedrock AgentCore Gateway 또는 Strands Box에 배포할 수 있다고 보도됐어요.</li>
+          <li>AWS 공식 발표와 시작 안내에서 미리보기 조건과 연결 방법을 확인할 수 있어요.</li>
+        </ul>
+        <dl>
+          <dt>얻는 것</dt><dd>정책은 모델의 지시문이 아니라 외부에서 집행돼야 실수나 우회에 더 강해져요. 초안은 사람이 확인하고 승인해야 해요.</dd>
+          <dt>지금 할 일</dt><dd>AWS 문서의 시작 안내를 따라 Greenlight for Agents를 설치하고, 샘플에서 환불 한도 같은 규칙을 추가한 뒤 승인 흐름을 확인해 보세요.</dd>
+          <dt>왜 지금</dt><dd>에이전트가 실제 도구를 쓰는 사례가 늘면서 시스템 프롬프트에 적힌 규칙만으로는 권한을 통제하기 어렵다는 문제에 대응해요.</dd>
+        </dl>
+        <h4>출처</h4>
+        <ul>
+          <li><a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/">InfoQ</a> <span class="source-meta">· 보도 · 12-04 19:33 KST</span></li>
+          <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/">AWS What&#x27;s New</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+          <li><a href="https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html">AWS 문서</a> <span class="source-meta">· 공식 자료 · 발행 시각 미확인</span></li>
+        </ul>
+      </details>
+    </article>
+  </section>
+  <section class="coverage" aria-labelledby="coverage">
+    <h2 id="coverage">수집 범위</h2>
+    <p>수집 08:00 KST · 최근 36시간 · 기사 후보 38건 · 선정 8건</p>
+    <p>영상 후보 30편 · 영상 확인 2편</p>
+  </section>
+</main>
+</body>
+</html>
